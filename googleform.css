@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Noto+Sans+Old+North+Arabian&family=Playwrite+CU+Guides&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Syne+Tactile&display=swap');
+.google-sans-text {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "GRAD" 0;
+}  
+body {
+            background-color:rgb(226, 223, 235);
+            font-family: Arial, sans-serif;
+        }
+        form {
+            max-width: 700px;
+            margin:auto;
+        }
+        input {
+            display: block;
+            width: 60%;
+            padding-top:10%;
+            box-sizing: border-box;
+            border: none;
+            border-bottom: 2px solid gray;
+        }
+          div{
+            border: 1px solid gray;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            background-color: white;
+            padding: 20px;
+        }
+        input[type="submit"] {
+            float:left;
+            width:15%;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            padding: 10px;
+            
+        }
+      
+        form>div:first-child {
+            border-top: 15px solid blue;
+        }
+        .p1{
+            color: red;
+            display:inline;
+        }
+        .p2{
+            text-align: center;
+        }
+        .p3{
+          
+            padding-left:320px;
+        }
+        a{
+            color:black;
+        }
